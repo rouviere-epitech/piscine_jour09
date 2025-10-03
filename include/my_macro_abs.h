@@ -5,5 +5,6 @@
 ** Displays either N if the integer passed as parameter is negative or P,
 ** if positive or null.
 */
-#include <stdio.h>
-#define ABS(value) ((value < (0) ? (-value) : value))
+#ifndef ABS
+    #define ABS(value) ((value < (0) ? (-value) : value))
+#endif /*  ABS */
