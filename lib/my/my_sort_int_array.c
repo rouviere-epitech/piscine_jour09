@@ -7,9 +7,8 @@
 */
 #include <stdio.h>
 #include <unistd.h>
-void my_putchar(char c);
+#include "mya.h"
 
-int my_sort_int_array(int *tab, int size)
+void my_sort_int_array(int *tab, int size)
 {
-    return 0;
 }

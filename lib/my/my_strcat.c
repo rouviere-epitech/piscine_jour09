@@ -8,7 +8,7 @@
 #include <stdio.h>
 #include <unistd.h>
 
-int my_strlen(char const *str);
+#include "mya.h"
 
 char *my_strcat(char *dest, char const *src)
 {

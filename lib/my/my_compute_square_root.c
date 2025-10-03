@@ -7,9 +7,9 @@
 */
 #include <stdio.h>
 #include <unistd.h>
-void my_putchar(char c);
+#include "mya.h"
 
-int my_compute_square_root(int nb, int power)
+int my_compute_square_root(int nb)
 {
     return 0;
 }

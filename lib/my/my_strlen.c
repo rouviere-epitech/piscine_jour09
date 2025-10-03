@@ -7,7 +7,7 @@
 */
 #include <stdio.h>
 #include <unistd.h>
-void my_putchar(char c);
+#include "mya.h"
 
 int my_strlen(char const *str)
 {
